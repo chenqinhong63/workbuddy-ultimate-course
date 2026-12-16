@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>讲师提词稿 · WorkBuddy FDE 企业交付终极营（¥1999 终极版 · 42页 · 6小时）</title>
+  <style>
+    :root { --accent: #B45309; --accent-bg: #FEF7E7; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei',sans-serif; background: #F6F7F9; color: #111827; line-height: 1.65; }
+    .top { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid #E5E7EB; padding: 12px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .top h1 { font-size: 15.5px; font-weight: 800; color: #111827; }
+    .top-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .toc-pill { text-decoration: none; font-size: 12.5px; font-weight: 700; color: var(--accent); background: var(--accent-bg); padding: 5px 11px; border-radius: 999px; }
+    .btn { border: 1px solid #D1D5DB; background: #fff; color: #111827; padding: 6px 12px; border-radius: 8px; font-size: 12.5px; font-weight: 700; cursor: pointer; text-decoration: none; font-family: inherit; }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .wrap { max-width: 900px; margin: 18px auto 48px; padding: 0 16px; }
+    .group-title { font-size: 19px; font-weight: 800; color: var(--accent); margin: 28px 0 12px; padding-left: 12px; border-left: 4px solid var(--accent); scroll-margin-top: 76px; }
+    .slide-note { background: #fff; border: 1px solid #E5E7EB; border-radius: 14px; padding: 16px 18px; margin-bottom: 14px; box-shadow: 0 1px 3px rgba(0,0,0,0.04); break-inside: avoid; }
+    .sn-head { display: flex; align-items: flex-start; gap: 11px; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid #F1F5F9; }
+    .sn-num { background: var(--accent); color: #fff; font-size: 12px; font-weight: 800; padding: 3px 9px; border-radius: 7px; flex-shrink: 0; font-variant-numeric: tabular-nums; margin-top: 2px; }
+    .sn-title { font-size: 16px; font-weight: 800; color: #0F172A; line-height: 1.35; }
+    .sn-meta { font-size: 12px; color: #64748B; margin-top: 3px; font-weight: 600; }
+    .box { border-radius: 10px; padding: 10px 13px; margin-bottom: 8px; font-size: 14.5px; border: 1px solid #E5E7EB; background: #F9FAFB; }
+    .box:last-child { margin-bottom: 0; }
+    .lbl { font-size: 11.5px; font-weight: 800; margin-bottom: 4px; letter-spacing: 0.02em; }
+    .box.quote { background: #FFFBEB; border-color: #FDE68A; border-left: 3.5px solid #D97706; color: #78350F; font-weight: 700; }
+    .box.quote .lbl { color: #B45309; }
+    .box.points ul { padding-left: 18px; }
+    .box.points li { margin-bottom: 4px; }
+    .box.trans { background: #EFF6FF; border-color: #BFDBFE; border-left: 3.5px solid #2563EB; color: #1E3A8A; font-weight: 600; }
+    .box.trans .lbl { color: #1D4ED8; }
+    .box.ask { background: #ECFDF5; border-color: #A7F3D0; border-left: 3.5px solid #059669; color: #065F46; }
+    .box.ask .lbl { color: #047857; }
+    .box.rescue { background: #FEF2F2; border-color: #FECACA; border-left: 3.5px solid #DC2626; color: #7F1D1D; }
+    .box.rescue .lbl { color: #B91C1C; }
+    @media print { .top { display: none; } body { background: #fff; } .wrap { max-width: 100%; margin: 0; } }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <h1>WorkBuddy FDE 企业交付终极营（¥1999 终极版 · 42页 · 6小时） · 完整讲师提词稿（42 页）</h1>
+    <div class="top-actions">
+      <a class="toc-pill" href="#grp-overview">终极总览</a><a class="toc-pill" href="#grp-u1">第一课 · FDE 与 AI 工程 (2h)</a><a class="toc-pill" href="#grp-u2">第二课 · 挖需求 / WMA / 安全 (2h)</a><a class="toc-pill" href="#grp-u3">第三课 · 验收 / 蒸馏 / 21 问 (2h)</a>
+      <button type="button" class="btn btn-primary" onclick="window.print()">打印 / 存为 PDF</button>
+      <a class="btn" href="index.html">返回课件大屏</a>
+    </div>
+  </header>
+  <main class="wrap"><h2 class="group-title" id="grp-overview">终极总览</h2>
+      <section class="slide-note" id="s-01">
+        <div class="sn-head">
+          <span class="sn-num">P01</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">FDE 交付终极营：能交付、能管全局、能收钱</div>
+            <div class="sn-meta">FDE 终极交付营总览 · 开场 3 分钟</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“会用 AI 对话的人很多，但能走进企业一线、挖出真需求、安全交出结果并沉淀可复用资产的 FDE，才是市场稀缺的交付角色。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>开场定调：严格对应腾讯官方 Stage 4《FDE 前哨部署工程师》12 课核心方法，不讲空话、不编造未公开参数。</li><li>点明两类学员直接收获：企业负责人带走全套后台与安全自检工具；对外陪跑顾问直接带走 5 份标准交付模板。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“先花 2 分钟看清官方 Stage 4 十二课是如何浓缩进今天三场 2 小时课程的。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>现场摸底：今天来「操盘自家公司 AI 落地」的多，还是「对外承接企业陪跑交付」的多？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>非程序员问能否听懂：“可以。官方 FDE 先判该做什么，再用工程纪律控交付。今天把 Harness、Loop、PEV、WMA 全翻译成业务白话，零代码照样能管全局。”</div></div>
+      </section>
+      <section class="slide-note" id="s-02">
+        <div class="sn-head">
+          <span class="sn-num">P02</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">Stage 4 十二课全景：立项到验收复用</div>
+            <div class="sn-meta">Stage 4 十二课全景地图 · 开场 2 分钟</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“敢把没公布的口径写上『待确认』，敢把 4 小时实操拆成课上 2 小时 + 课后 2 小时，客户才敢把高预算项目交给你。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>指着三栏映射图说明：官方 12 节线下课共 24 小时，今天把核心骨架、验收标准和交互兵器提炼进 6 小时，每步都有交付物。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“作战地图已铺开，进入第一课：先立 FDE 角色定位，选对腾讯五产品，再打牢 AI 工程四柱。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>三大模块里，目前你最想补哪块短板：选型工程、安全后台，还是验收与沉淀？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>担心 6 小时记不住：“第三课压轴内置官方『21 问自测雷达』，现场测完自动锁定最弱项并生成回岗首周 5 步清单。”</div></div>
+      </section><h2 class="group-title" id="grp-u1">第一课 · FDE 与 AI 工程 (2h)</h2>
+      <section class="slide-note" id="s-03">
+        <div class="sn-head">
+          <span class="sn-num">P03</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">第一课：FDE 原则 × 五产品矩阵 × 工程四柱</div>
+            <div class="sn-meta">第一课 · FDE 与 AI 工程（2h） · 00:00 - 00:03（3分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“方向错了返工最贵；选错产品，提示词写得再好也落不了地。第一课专治企业 AI 的方向跑偏与工程失控。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>用 3 分钟预告 5 段递进节奏：先定角色（FDE），再选工具（五产品矩阵），再立纪律（AI 工程四柱），最后跑最小试点。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“FDE 前哨部署工程师跟传统售前、驻场实施到底差在哪？下一页一表分清。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>大家以前买软件或做数字化项目，遇过“售前讲得美、实施落不了地、一年后无人用”的情况吗？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>老板问非专职工程师学 FDE 何用：“老板学 FDE 是拿到识人、管外包、验交付的标尺，3 分钟分清对方真专业还是空讲概念。”</div></div>
+      </section>
+      <section class="slide-note" id="s-04">
+        <div class="sn-head">
+          <span class="sn-num">P04</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">什么是 FDE？与售前、实施的核心区别</div>
+            <div class="sn-meta">官方 Stage 4 第 1 课 · FDE 本质 · 00:03 - 00:11（8分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“售前负责让你心动，实施负责按图纸盖房；FDE 负责先判这块地值不值、亲手盖到能用，还把标准模具留下来下次三天盖一栋。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>举官方生意例子：帮连锁店搭客服智能体，接高频问答并把退货/询价话术沉淀成可复用 Skill，开第二家新店直接复制上岗。</li><li>点明高客单收费基础：只画方案难收高价，跑通「判断 + 交付 + 沉淀」三件事才值溢价。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“怎么一眼分清一个人是真 FDE 还是空讲概念？官方给了一块试金石和 Echo×Delta 双轮引擎。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>你身边见过的 AI 外包团队，大多停留在售前阶段，还是实施阶段？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>问一人扛三事会不会累死：“靠 Echo 与 Delta 分阶段 + WorkBuddy 放大执行，越复用越轻，不靠人熬夜硬扛。”</div></div>
+      </section>
+      <section class="slide-note" id="s-05">
+        <div class="sn-head">
+          <span class="sn-num">P05</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">真假 FDE 试金石与 Echo × Delta 双轮</div>
+            <div class="sn-meta">试金石 · Echo 与 Delta 双轮 · 00:11 - 00:19（8分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“没有 Delta 的 Echo 是空谈顾问，没有 Echo 的 Delta 是盲目返工；项目结束没留可复用资产，就是停不下的体力打工。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>左右手比划直白记忆：Echo = 拿主意，Delta = 干出来。</li><li>试金石硬标准：哪怕当时客户夸做得好，只要下次同类业务还得从零重做一遍，就说明没沉下资产，必须补课。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“知道试金石后，进公司实际落地最容易踩哪三大坑？FDE 该放哪个部门？下一页 5 分钟自查。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>回想过去做成的一件事，明天再做类似的，你能 10 分钟复用上次沉下来的模板吗？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>单人做顾问怎么分 Echo 与 Delta：“按时间强制切帽：前 3 天只戴 Echo 帽挖需求判真伪，绝不写配置；立项后再换 Delta 帽工程落地。”</div></div>
+      </section>
+      <section class="slide-note" id="s-06">
+        <div class="sn-head">
+          <span class="sn-num">P06</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">交付三大陷阱自查 &amp; FDE 组织归属取舍</div>
+            <div class="sn-meta">陷阱自查 · 组织归属与兜底 · 00:19 - 00:25（6分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“组织归属没有放之四海都对的标准答案，硬标准只有两条：谁拍板优先级、谁独立复核验收。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>说明官方务实立场：看清三种放法利弊，结合自家公司架构取舍。</li><li>30 人以内中小企业稳妥组合：老板亲自挂帅当 Echo + 1–2 名懂业务的骨干当 Delta 种子。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“角色立住了，进入官方第 2 课：看清腾讯五大 AI 产品全景矩阵，避免拿错工具。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>结合贵司架构，如果明天设 FDE 角色，你倾向放在哪个部门、由谁独立复核？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>小公司没 IT 部怎么办：“没有 IT 沟通包袱反而是优势。业务骨干直连老板，少一层传话筒，用 WorkBuddy 零代码落地更快。”</div></div>
+      </section>
+      <section class="slide-note" id="s-07">
+        <div class="sn-head">
+          <span class="sn-num">P07</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">腾讯五大 AI 产品矩阵 &amp; 三层赋能</div>
+            <div class="sn-meta">官方 Stage 4 第 2 课 · AI 体系矩阵 · 00:25 - 00:35（10分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“办公找 WorkBuddy，改码修错找 CodeBuddy，建企业应用找 ADP，想创意找 Miora，做设计改海报找 Ardot；选错产品，提示词再好也救不了场。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>实机观察：WorkBuddy 插件市场已可见「腾讯设计 Ardot」，五产品彼此打通构成协同生态。</li><li>严守口径：对 Miora、Ardot 只讲官方定位分工（创意管想什么、设计管做成什么样），绝不编造未公开参数和价格。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“如何快速给真实生意配最省钱组合？下一页用『五产品选型罗盘』现场配一遍。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>对照自家业务，这五个产品里除了 WorkBuddy，你最可能配合用到另外哪一个？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>追问 Miora 和 Ardot 收费与开放节奏：“以腾讯官方当期公示为准，课堂绝不编未公开报价；先按定位做架构选型，采购再查公示。”</div></div>
+      </section>
+      <section class="slide-note" id="s-08">
+        <div class="sn-head">
+          <span class="sn-num">P08</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">【互动兵器 ①】五大 AI 产品场景选型罗盘</div>
+            <div class="sn-meta">互动兵器 ① · 五大产品选型罗盘 · 00:35 - 00:43（8分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“专业 AI 顾问把手里的五把工具按场景配对，帮企业把每一分预算花在最对口的那一件上。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>逐个点击 4 个场景演示，重点指出红色「防选错提醒」和右侧「面向老板沟通话术」。</li><li>主动劝客户“先用 WorkBuddy 跑小试点、别盲目花钱重开发”，客户信任度会明显提升。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“角色立住、工具认全，马上进入第 1 轮 15 分钟实操：写《FDE 判断表 + 产品组合单》。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>刚才四个场景里，哪一个让你意识到“幸好没花冤枉钱选错工具”？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>业务同时跨两场景怎么配：“主干用 WorkBuddy，创意设计配 Miora + Ardot，把各段分工理由写清就行。”</div></div>
+      </section>
+      <section class="slide-note" id="s-09">
+        <div class="sn-head">
+          <span class="sn-num">P09</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">【实操 1】15 分钟写判断表与产品组合单</div>
+            <div class="sn-meta">课上实操 1 · 判断表与产品组合 · 00:43 - 00:58（15分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“写完这两页纸，你就脱离了只玩提示词的阶段，开始用企业架构师的视角审视业务。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>巡场盯两件事：第一，Echo 和 Delta 有没有混写；第二，试金石缺口要落到具体（如缺标准报价核对表与复核人）。</li><li>最后 2 分钟抽 1 位学员读组合单，现场点评并指出 1 个更具体的切入点。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“方向和工具定好，下半场 60 分钟进入『AI 工程四柱』，解决智能体跑偏与死循环。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>写完这两张表，有没有发现哪项工作该先补数据门槛、不急着上 AI？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>暂无真实客户怎么写：“拿当前公司岗位、亲友生意或电商/教培/外贸常见工单作演练靶子，贴近真实才练得出来。”</div></div>
+      </section>
+      <section class="slide-note" id="s-10">
+        <div class="sn-head">
+          <span class="sn-num">P10</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">AI 工程前两柱：可执行规格 + 精选上下文</div>
+            <div class="sn-meta">官方 Stage 4 第 3 课 · AI 工程前两柱 · 00:58 - 01:10（12分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“很多人以为模型跑偏是 AI 不行，其实八成是人偷懒：要求未写成规格，资料一股脑全塞。选上下文是人的责任。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>重点讲第 3 问「换一个人读这份规格，会不会做出两种东西？」，这是写工作指令的关键标尺。</li><li>结合 WorkBuddy 实机「经济模式」（自动压缩冗余上下文省积分），说明精选上下文既提准又直接帮企业省钱。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“规格写清、上下文选准后，怎么包成稳态系统并防死循环？下一页拆解工程后两柱。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>大家以前用 AI，是不是经常懒得挑，把整个文件夹 50 个文件全拖进去？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>文件太多不知选哪几个：“两步解：先用 Ask 模式或资料库搜出最相关 2–3 个文件，再新开任务只喂这几个干活。”</div></div>
+      </section>
+      <section class="slide-note" id="s-11">
+        <div class="sn-head">
+          <span class="sn-num">P11</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">Harness · Loop 停止条件 · MCP 认证</div>
+            <div class="sn-meta">官方 Stage 4 第 3 课 · AI 工程后两柱 · 01:10 - 01:20（10分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“模型是发动机，Harness 是包住它的车身，Loop 是油门，提前写死的停止条件就是刹车；没刹车的 AI 跑越快亏越大。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>汽车类比放慢语速讲：业务高管一听就懂为何只买大模型 API 不等于企业 AI 落地。</li><li>牢记「3 圈停止线」：写任何 Agent 规格必须注明“最多尝试 3 次，报错或缺数立刻停止并通知人工”，省积分又防事故。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“说完发动机和底盘，打开 WorkBuddy v5.13.1「设置 → 模型」实机界面，看如何接自有与辅助模型。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>听完发动机、车身、刹车类比，现在能给同事讲明白 Harness 和 Loop 了吗？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>技术追问底层代码：“WorkBuddy 客户端与云端 WMA 已封装沙箱隔离、工具调度与循环控制，FDE 聚焦管好规格、上下文与刹车线。”</div></div>
+      </section>
+      <section class="slide-note" id="s-12">
+        <div class="sn-head">
+          <span class="sn-num">P12</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">实机核验：设置 → 模型与辅助任务模型</div>
+            <div class="sn-meta">实景导览 ① · 自定义模型与辅助模型 · 01:20 - 01:26（6分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“客户 IT 总监常问能不能接私有模型、配置文件在哪；你亮出实机图和 models.json 路径，对方立刻认可专业度。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>逐一点开 3 个控制点，特别提醒第 2 点安全习惯：含 API Key 的配置文件绝不能截图发群或传公网。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“原理与实机看完，下一页启用『工程规格三问与 Loop 画布』，现场写零歧义工程单。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>之前知道 WorkBuddy 可以加自定义模型，还能单独指定「辅助任务模型」负责摘要和记忆筛选吗？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>问自己买 API 还是用自带模型：“中小团队和个人用官方内置最省事；仅在企业已有私有模型采购合同或合规硬要求时再配自定义。”</div></div>
+      </section>
+      <section class="slide-note" id="s-13">
+        <div class="sn-head">
+          <span class="sn-num">P13</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">【互动兵器 ②】工程规格三问与 Loop 画布</div>
+            <div class="sn-meta">互动兵器 ② · 工程规格与 Loop 画布 · 01:26 - 01:33（7分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“把工程单放进 WorkBuddy Plan 模式或发给业务与技术，所有人对齐同一张图纸，消除理解偏差。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>现场改第 1 和第 4 输入框演示实时更新，重点指出第 5 条 Loop 刹车线和第 6 条 MCP 认证失败断开铁律。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“图纸画好了，有限时间怎么带客户跑通完整闭环？看官方第 4 课『4 小时分段拆法』。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>把「绝不塞全年历史表」和「连续 3 圈报错转人工」写进去后，是不是更像工程图纸了？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>问小事也要写这么全吗：“随手润色不用；但凡团队复用、接真实系统或向老板/客户交付的任务，写这张单能省大量返工。”</div></div>
+      </section>
+      <section class="slide-note" id="s-14">
+        <div class="sn-head">
+          <span class="sn-num">P14</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">4 小时实操分段拆法与现场卡壳兜底</div>
+            <div class="sn-meta">官方 Stage 4 第 4 课 · 实操拆法 · 01:33 - 01:40（7分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“敢当客户面实说『完整闭环需 4 小时，现场跑通前 3 步，接真实系统另排 2 小时』，坦诚比盲目承诺更有分量。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>立顾问职业分寸：现场网络或权限不通时，按第 2 条切换「标明演示数据的本地样例」，客户反而认可你的工程素养。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“现在进入第一课实操 2：写完《工程单》，用 WorkBuddy 跑通首个试点。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>记住 4 小时分段拆法了吗？课上 2 小时跑哪三步，课后 2 小时补哪两步？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>问为何自动化和治理必须成对讲：“只设定时不管谁盯异常，等于把无人驾驶车开上高速人去睡觉，两者必须绑定。”</div></div>
+      </section>
+      <section class="slide-note" id="s-15">
+        <div class="sn-head">
+          <span class="sn-num">P15</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">【实操 2】16 分钟写工程单并验最小闭环</div>
+            <div class="sn-meta">课上实操 2 · 工程规格与试点验证 · 01:40 - 01:56（16分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“把写好的工程单放进 Ask 模式当严苛审核官；经得住规格三问检验的需求，跑起来才能稳。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>巡场盯两处：有没有写「绝不塞哪些资料」，停止条件具不具体（把“差不多就停”现场改硬）。</li><li>最后 2 分钟请 1 位同学读 AI 揪出的模糊词，体会先审规格再开工的价值。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“第一课底座打牢，4 分钟复盘收束，休息 10 分钟进第二课：挖需求、管 WMA、筑安全网。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>让 Ask 模式挑刺时，是不是揪出几处自以为写清、其实还含糊的地方？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>问这不就是传统需求文档吗：“传统文档给人看，人会猜潜台词；AI 规格给模型与 Harness 看，差条刹车线就会死循环。”</div></div>
+      </section>
+      <section class="slide-note" id="s-16">
+        <div class="sn-head">
+          <span class="sn-num">P16</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">第一课复盘：FDE 进场前 4 条铁律</div>
+            <div class="sn-meta">第一课小结 · FDE 工程铁律 · 01:56 - 02:00（4分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“第一课立住了工程底盘。休息 10 分钟回来，第二课走进企业现场：挖真需求、管 WMA 后台、挂全套安全护栏。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>精炼串读 4 条铁律，宣布中场休息 10 分钟。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“休息 10 分钟，回来攻克企业交付最关键的三道现场关。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>第一课 4 条铁律里，哪一条让你觉得“早知道就能少踩一大坑”？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>课间有技术或老板问自家系统对接细节，用 Echo 心法先反问业务频次和数据门槛，把握顾问交流节奏。</div></div>
+      </section><h2 class="group-title" id="grp-u2">第二课 · 挖需求 / WMA / 安全 (2h)</h2>
+      <section class="slide-note" id="s-17">
+        <div class="sn-head">
+          <span class="sn-num">P17</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">第二课：挖真需求 × WMA 后台 × 安全护栏</div>
+            <div class="sn-meta">第二课 · 需求 / WMA / 安全（2h） · 00:00 - 00:03（3分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“挖不出真需求，上线变摆设；管不住后台护栏，跑越快事故越大。第二课把交付从能演示推进到敢上线。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>串讲 5 段节奏：先跟业务打交道（挖三层需求与顾一线人心），再进企业后台（WMA 七环+实机权限），最后挂安全防线（安全六关+黑名单+红绿灯）。</li><li>重申合规基调：不编未公开 WMA 积分公式、三端或护栏专有名，未公布口径标「待确认，以当期官方公示为准」。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“客户一见面就说『快给我做 AI 自动周报或客服』，别急着答应开工。先往下挖三层。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>大家做业务或接内部需求时，遇过“对方说啥我做啥，做完他自己都不用”的返工吗？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>非技术问后台和安全能懂吗：“后台七环和安全防线本质是管理规矩：谁看工资单、谁兜底、财务软件不准碰，业务负责人最熟悉这些边界。”</div></div>
+      </section>
+      <section class="slide-note" id="s-18">
+        <div class="sn-head">
+          <span class="sn-num">P18</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">进场挖真需求：三层访谈与试金石判真伪</div>
+            <div class="sn-meta">官方 Stage 4 第 6 课 · 进场挖真需求 · 00:03 - 00:13（10分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“客户说要一匹更快的马，往往因为货堵在仓库门口两小时。挖透三层，把假需求挡在开工前。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>逐层拆解「自动经营日报」案例，展示从第 1 层到第 3 层提问口径的递进。</li><li>重申真实纪律：客户答不出每天几单、耗时几小时，宁可标「待核实」，绝不自编“每天省 3 小时”。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“三层问透后蹲工位半天，还会发现藏在制度外的『隐性流程』和藏在心里的『抵触情绪』。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>回顾最近接的需求，你是停在第 1 层就开干，还是真的追问到了第 2、3 层？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>老板催得急不给时间挖：“给我 30 分钟跟一线骨干聊三句，比盲干三天返工省成本，先把真卡点钉准。”</div></div>
+      </section>
+      <section class="slide-note" id="s-19">
+        <div class="sn-head">
+          <span class="sn-num">P19</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">隐性流程 · 破一线抵触 · 业务 Demo</div>
+            <div class="sn-meta">现场破局 · 隐性流程与一线抵触 · 00:13 - 00:22（9分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“制度写在墙上，流程藏在老员工嘴边；技术靠工程解，一线抵触只能先照顾情绪再让他亲眼看见益处。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>讲活「老销售报价前口头问仓库」案例，让听众回想自家公司“不写进手册、少了就出事”的口头动作。</li><li>强调「对内讲技术，对外只讲业务、结果与变化」，远离向量、上下文窗口等黑话。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“15 分钟实操 1：把三层深挖提问、揪隐性流程与业务 Demo 改写一次练透。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>贵司现场最典型的“制度没写、靠老员工口头问一句才不出事”的隐性动作是什么？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>老员工不肯吐经验：“别拿本子审问他，请他当『AI 总教练』，用他名字命名首批模板并明确免责，变威胁为荣誉。”</div></div>
+      </section>
+      <section class="slide-note" id="s-20">
+        <div class="sn-head">
+          <span class="sn-num">P20</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">【实操 1】15 分钟访谈深挖与 Demo 改写</div>
+            <div class="sn-meta">课上实操 1 · 进场访谈通关 · 00:22 - 00:37（15分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“能把『多智能体检索知识库』译成『10 秒帮新销售核完库存和底价，拍板签字归你』，这就叫值钱的沟通力。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>巡场盯第 3 项 Demo 改写：见到“模型参数、检索向量、智能体调度”等词立刻删掉，换回业务动作和结果。</li><li>最后 3 分钟抽 1–2 位同学读改写前后对比，直观感受差距。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“一线需求和人心对齐后，全公司上百人一起用怎么管？进官方第 5 课：WMA 企业后台七环节。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>把技术词换成业务结果后，一线主管是不是更容易点头配合了？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>两三人小老板要写访谈题吗：“照样管用。拿这 3 句问老销售和老库管，半小时就能揪出平时全靠人吼的漏洞。”</div></div>
+      </section>
+      <section class="slide-note" id="s-21">
+        <div class="sn-head">
+          <span class="sn-num">P21</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">WMA 企业后台七环节：从单兵到管全局</div>
+            <div class="sn-meta">官方 Stage 4 第 5 课 · 企业后台与 WMA · 00:37 - 00:47（10分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“个人装软件看顺不顺手，企业买系统看能不能管。摊出后台七环节，企业 IT 总监立刻把你当懂治理的同行。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>对照七张卡片顺时针串读，保持官方合规克制：第 1 环不编未公布端专有名；第 6 环 WMA 积分口径标以当期官方公示为准。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“老板与 IT 最常追问部署怎么选、能力怎么发、WMA 异常怎么止损。下一页深拆。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>贵司推新工具时，最容易在哪一环失控（离职权未收、还是插件乱装）？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>追问 WMA 最新版本和后台菜单：“菜单与配额随版本迭代，以当期官方企业交付公示为准；管人管权管账的七环逻辑不变。”</div></div>
+      </section>
+      <section class="slide-note" id="s-22">
+        <div class="sn-head">
+          <span class="sn-num">P22</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">后台三铁律：按约束选 · 策略发 · 异常先停</div>
+            <div class="sn-meta">后台核心管控 · 选型 / 下发 / 审计 · 00:47 - 00:58（11分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“能力绝不全量下发、异常先停下发再核查、未公示口径写待确认；这三句话让 CFO 和安全官立刻信服。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>讲透「先停下发再查日志」：切忌观察两天，死循环跑一宿额度和数据风险都会迅速放大。</li><li>严守底线：面对未公布 WMA 计费或积分细则，绝不自编换算比例，一律标「待确认，以当期官方公示为准」。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“切入 WorkBuddy v5.13.1「设置 → 通用 → 权限」实机页，看单机端怎样配合后台守底线。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>若明天全员推 WorkBuddy，哪类高危能力你绝不会全量下发给实习生？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>暂未买企业后台只用桌面端怎么控：“客户端『通用』与『智能体』内置经济模式、锁屏、代理和数据迁移开关，下页逐个核验。”</div></div>
+      </section>
+      <section class="slide-note" id="s-23">
+        <div class="sn-head">
+          <span class="sn-num">P23</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">实机核验：设置 → 通用权限与数据迁移</div>
+            <div class="sn-meta">实景导览 ② · 客户端通用权限与数据安全 · 00:58 - 01:05（7分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“进过企业机房交付的人，才会盯住锁屏运行、防休眠、网络代理和电脑数据迁移这几个开关，成败藏在运维细节里。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>逐一点开 1 到 5 号控制点讲解，重点讲第 1 点锁屏运行策略与第 4 点内网代理适配。</li><li>顺带指出左侧「套餐与积分」入口，与后台积分口径自然呼应（不编具体额度）。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“进入官方 Stage 4 第 10 课最受负责人关注的核心：安全治理一张网与上线护栏。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>遇过吃顿午饭电脑休眠、大任务半路报错中断吗？现在找到防休眠开关了吧？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>问打开锁屏运行安不安全：“随身笔记本涉密多建议关闭；仅物理安全机柜或受控工位专机，由管理员评估后开启。”</div></div>
+      </section>
+      <section class="slide-note" id="s-24">
+        <div class="sn-head">
+          <span class="sn-num">P24</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">安全前两关：约束三层拆责与四行数据边界</div>
+            <div class="sn-meta">官方 Stage 4 第 10 课 · 安全边界与权限 · 01:05 - 01:15（10分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“客户账款单能进，员工工资单绝不能进；草稿智能体写，终审永远归人。摊出这张四行表，老板顾虑消一半。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>严守口径：讲约束三层重在每层写明负责人、检查法与后果，不编造未公开专有术语。</li><li>用「账款单 vs 工资单」的直观对比让听众牢记书面边界。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“画清四条边界后，上线前后还有四道硬铁闸：三权分立、审计回放、评测门槛、护栏与兜底。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>对照第一行，贵司上 AI 最先拉黑哪两类绝不能进系统的敏感文件？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>员工私自粘贴工资单怎么办：“口头提醒不够，要靠后台审计留痕、客户端黑名单与下页常驻护栏联防。”</div></div>
+      </section>
+      <section class="slide-note" id="s-25">
+        <div class="sn-head">
+          <span class="sn-num">P25</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">安全后四关：三权分立 · 审计 · 门槛 · 护栏</div>
+            <div class="sn-meta">安全治理后四关 · 权限 / 审计 / 护栏 · 01:15 - 01:25（10分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“写『由相关团队兜底』等于没人兜底；必须写死『15 分钟内由财务王主管接管、按备用表复核』且定期演练。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>用「报价单少优惠 3 分钟定位」案例讲清审计作用：出纠纷快速查清事实分清责任。</li><li>严守合规：三类常驻护栏用业务语言讲清（输入、运行、输出），不杜撰未发布的官方分类专有名。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“切回 WorkBuddy v5.13.1「设置 → 智能体」实机页，看客户端控成本与拉黑高危软件。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>大家公司现有流程里，写清“出异常几分钟内由哪位具体人兜底”了吗？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>业务催先上线再补测：“等于没装刹车上高速，一旦敏感数据泄露整条线关停整改，反而慢得多。”</div></div>
+      </section>
+      <section class="slide-note" id="s-26">
+        <div class="sn-head">
+          <span class="sn-num">P26</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">实机核验：设置 → 智能体护栏与黑名单</div>
+            <div class="sn-meta">实景导览 ③ · 智能体护栏与成本控制 · 01:25 - 01:31（6分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“企业负责人亲眼看到『电脑操控可随时停止撤权』和『禁止操作的应用』安全黑名单，安全疑虑当场消掉八成。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>逐一点开 5 个控制点演示，重点停在第 2 点经济模式和第 5 点禁止操作黑名单。</li><li>结合第 3 点 5 大官方库图标（资料库、ima、会议、文档、网盘），强调生态协同且读取边界清晰。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“理论与实机验完，启用第二课互动兵器：『上线安全红绿灯自检台』。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>明天回公司打开「禁止操作的应用」，第一个拉黑的软件是什么？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>拉黑企微影响查腾讯文档吗：“不会。腾讯文档走官方授权连接器/检索，这里禁的是模拟操控桌面窗口，精准隔离。”</div></div>
+      </section>
+      <section class="slide-note" id="s-27">
+        <div class="sn-head">
+          <span class="sn-num">P27</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">【互动兵器 ③】上线安全红绿灯自检台</div>
+            <div class="sn-meta">互动兵器 ③ · 上线红绿灯自检台 · 01:31 - 01:36（5分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“以前争能不能上线靠嗓门；现在红绿灯自检台投大屏，少一项自动拦截，7/7 全绿才准试跑。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>演示 3/7 红灯 → 4/7 黄灯 → 7/7 绿灯，点击复制报告展示存档格式。</li><li>强调第 7 项：未写清「谁接、多久接、怎么处理」坚决不打勾。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“看综合战例：一个『审核智能体』上线前的全套安全治理动作。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>对照这 7 项，大家过去上过的 AI 脚本处于红灯、黄灯还是绿灯状态？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>老板嫌 7 道关慢：“先花 1 天在一两个小流程补齐 7 项，换半年不出事不被安全部门叫停，最省时间。”</div></div>
+      </section>
+      <section class="slide-note" id="s-28">
+        <div class="sn-head">
+          <span class="sn-num">P28</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">战例演练：审核智能体上线前五步治理</div>
+            <div class="sn-meta">综合战例 · 审核智能体上线治理 · 01:36 - 01:41（5分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“AI 审核智能体最值钱的，是遇高风险单绝不瞎拍板，15 分钟内叫停并把证据递到主审人桌上。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>串讲 5 步动作与必检表，指出这是财务、法务、电商审单愿付费的标准范式，第三课再提炼成跨行业 SOP。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“进入第二课实操 2：亲手写齐能进合同附件的两份标准交付文档。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>看完审核战例，大家知道怎么给客户写上线安全验收方案了吗？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>小公司没法务兜底写谁：“写实际拍板人（老板或财务/业务主管），真实写清姓名和响应分钟数，责任不悬空。”</div></div>
+      </section>
+      <section class="slide-note" id="s-29">
+        <div class="sn-head">
+          <span class="sn-num">P29</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">【实操 2】16 分钟写齐 WMA 与安全兜底单</div>
+            <div class="sn-meta">课上实操 2 · WMA 配置单与安全兜底 · 01:41 - 01:57（16分钟，含现场互评）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“能把这两份交付文档摊在企业老板和 IT 总监面前，不必靠低价竞争，专业标准会替你说话。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>巡场盯两疏漏：人工兜底栏写“相关负责人”的立刻换真实姓名和分钟数；全员全开的改成按组策略下发。</li><li>引导学员用第 11 页红绿灯台核验刚写的方案，体验从红灯补到绿灯的闭环。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“3 分钟复盘收束，休息后进入第三课压轴：PEV 验收、双向蒸馏与官方 21 问结业认证。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>写完这两份交付文档，下周跟企业客户谈合作心里是不是更有底气了？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>小团队也要写那么细吗：“先一页纸写死『啥数据禁进、啥软件拉黑、异常谁几分钟接管』三条保命底线，接大单直接放大。”</div></div>
+      </section>
+      <section class="slide-note" id="s-30">
+        <div class="sn-head">
+          <span class="sn-num">P30</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">第二课复盘：划边界、管后台、稳人心再上线</div>
+            <div class="sn-meta">第二课小结 · 需求、后台与安全 · 01:57 - 02:00（3分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“第一课立住工程底盘，第二课抓稳需求、WMA 后台与安全护栏；休息 10 分钟回来，第三课解决验收收款与资产复利。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>带领全场快速串读 4 块压舱石，宣布中场休息 10 分钟。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“休息 10 分钟，回来进第三课：验收、蒸馏与官方 21 问通关认证。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>回公司最先落地的「第一刀安全动作」是什么？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>课间问 PEV 和双向蒸馏是什么：“PEV 让验收有据不扯皮，双向蒸馏拉开交付复利差距，休息回来展开。”</div></div>
+      </section><h2 class="group-title" id="grp-u3">第三课 · 验收 / 蒸馏 / 21 问 (2h)</h2>
+      <section class="slide-note" id="s-31">
+        <div class="sn-head">
+          <span class="sn-num">P31</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">第三课：PEV 验收 × 双向蒸馏 × 21 问通关</div>
+            <div class="sn-meta">第三课 · 验收 / 蒸馏 / 21 问（2h） · 00:00 - 00:03（3分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“做出来只算走完一半；能拿硬证据让客户签字收口、再把踩过的坑炼成复用资产，才算合格 FDE。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>串起三课主线：第一课立工程底盘 → 第二课挖需求与挂安全 → 第三课硬验收、双向蒸馏与 21 问自测。</li><li>重申零虚构原则：课上不编未验证数据、不乱许口头承诺，每步全拿证据与书面记录说话。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“项目最常卡在『技术说做完了，客户不认账』。先学官方第 7 课核心：交付 PEV 闭环。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>过去带队做项目或买外包，是不是常卡在最后 10% 验收扯皮、迟迟收不了尾？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>公司内部项目也要正式验收吗：“更需要。内部部门最易做个样子无人认账，有标尺和书面确认才不白干。”</div></div>
+      </section>
+      <section class="slide-note" id="s-32">
+        <div class="sn-head">
+          <span class="sn-num">P32</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">交付 PEV 闭环：做完不等于能验收收款</div>
+            <div class="sn-meta">官方 Stage 4 第 7 课 · 交付 PEV 闭环 · 00:03 - 00:14（11分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“客户口头夸一句『还行』千万别当真；白纸黑字、可测可回放的 PEV 书面验收，才保收款也保质量。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>逐一点透 PEV 三环（交付/评测/验收）和 4 个硬标志（能复现、有记录、书面认、能回放）。能回放当时输入和错步，才敢逐步放权。</li><li>念清排障双铁律：新人评测不过就疯狂改提示词越改越乱，八成是标准写糊或喂了脏上下文。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“客户刚上线第一周就想一口气铺完 10 家店、还临时加需求怎么拦？看下一页三件控盘工具。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>大家见过最容易扯皮的验收话术，是不是那句“感觉准确率挺高、差不多了”？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>客户自己说不清好标准怎么办：“拉过去一周 20–30 条真实老工单出来，当场问『这批做到什么样你肯签字』，10 分钟对齐。”</div></div>
+      </section>
+      <section class="slide-note" id="s-33">
+        <div class="sn-head">
+          <span class="sn-num">P33</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">L0–L4 成熟度 · 控范围四纪律 · 扩单法</div>
+            <div class="sn-meta">成熟度尺子 · 控范围与扩单 · 00:14 - 00:25（11分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“客户临时加需求你口头答应『顺手改一下』，往往是利润归零、验收无限拖的起点。回标准、看档位、书面确认再动。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>用 L0–L4 给老板降温：别上来就要 L4 规模自治，先低成本在 1 家样板店打穿 L2 书面验收。</li><li>1 个店跑稳再扩 10 个店兼顾交付风控和商业扩单：小试点好拍板，首店出果后二期顺理成章。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“把第 1 家店成功经验复制到第 2 到 10 店靠什么？靠官方第 8 课『双向蒸馏』。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>跟连锁老板谈方案，报全门店大方案容易签，还是先锁 1 样板店过 L2 再扩 10 店容易签？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>老客开口加小需求怕伤感情：“话术：正为保证您下周按时过验上线，咱们把新需求记进二期清单书面定好，首期稳过立刻排上。”</div></div>
+      </section>
+      <section class="slide-note" id="s-34">
+        <div class="sn-head">
+          <span class="sn-num">P34</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">双向蒸馏：死文档总结 vs 活 Skill 资产</div>
+            <div class="sn-meta">官方 Stage 4 第 8 课 · 双向蒸馏 · 00:25 - 00:36（11分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“写进 Word 给老板看的叫项目总结，装进 WorkBuddy 让下一家新店直调还能自动过评测的，才叫组织资产。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>讲透退货话术新店直调例：老板怕开分店因为老店长分寸感带不走；双向蒸馏把分寸感炼成 Skill，新店首日按老店标准上岗。</li><li>点出「双向」二字：只提炼不落回下个项目实调过测，只算单向总结。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“很多公司做了沉淀库员工却不敢用、怕过时背锅；哪些事值重沉？看下一页。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>你们公司群文件或网盘里留的“经验文档”，算死文档还是能直接调用的活能力？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>记事本收藏提示词算资产吗：“只是半成品。必须补齐输入要求、输出格式、红线边界和评测标准并能工具直调，才算资产。”</div></div>
+      </section>
+      <section class="slide-note" id="s-35">
+        <div class="sn-head">
+          <span class="sn-num">P35</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">资产可信四底座 · 成本曲线 · 冷启动铁律</div>
+            <div class="sn-meta">资产可信 · 成本与冷启动 · 00:36 - 00:48（12分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“沉淀本身也要算账：月用 20 次的高频活值得花半天炼成重资产 Skill，年用 1 次的活记一页笔记足矣。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>提醒对外做顾问交付的学员守冷启动红线：未在内部跑通跨场景复用的半成品 Skill 绝不直接打包高价外售，一次翻车砸口碑。</li><li>员工不敢用沉淀库多怕担责；补齐溯源、留痕、红线、复用记录四维底座，团队才敢放心调用。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“验收标尺、控范围、双向蒸馏与成本曲线全学完，进入 15 分钟实操 1。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>盘点手头工作：哪件事月超 20 次最值得重沉，哪件事年做 1 次记一页笔记就行？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>单人起步无公司团队怎么冷启动：“拿自己 2–3 个真实历史文件或不同品类样本跑跨场实调、人工全检留痕，一样先踩平坑再对外交付。”</div></div>
+      </section>
+      <section class="slide-note" id="s-36">
+        <div class="sn-head">
+          <span class="sn-num">P36</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">【实操 1】15 分钟写验收、谈判与复用账本</div>
+            <div class="sn-meta">课上实操 1 · 验收、谈判与复用账本 · 00:48 - 01:03（15分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“敢拒口头顺便加需求还能让客户心服口服点头，底气来自手里攥着签过的《验收标准》与 L0–L4 尺子。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>结对演练巡场旁听：表扬拒口头白干并顺势帮客户列成「二期增项清单」的学员。</li><li>抽 1 份《复用账本》点评，纠偏把“年用 1 次”错标成重沉淀的情况。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“把所有积木拼成完整作战全景：官方第 11 课『案例全流程』与第 9 课『12 周养成』。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>刚才角色扮演按四纪律接招加需求时，话术是不是稳多了？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>验收标准写空怎么办：“贴进下方指令丢给 WorkBuddy Ask 模式，10 秒帮你把模糊形容词全找出来改硬。”</div></div>
+      </section>
+      <section class="slide-note" id="s-37">
+        <div class="sn-head">
+          <span class="sn-num">P37</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">案例全流程：先证明再放权与四阶段全景</div>
+            <div class="sn-meta">官方 Stage 4 第 11 课 · 案例全流程 · 01:03 - 01:12（9分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“做 Demo 别只求跑顺一次；开发推进核心是把 POC 跑成可回放评测系统，收尾交出『结果 + 沉淀』双交付。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>直接对应官方 21 问 B4 考点：四阶段（立项、方案设计、开发推进、项目管理）各自交付物。</li><li>牢记立项三问「做什么 / 为谁做 / 怎么算成」与「先证明，再放权」。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“一个审核业务打通后，怎么安全迁往第二、三个审核场景？看『审核范式 SOP 复用』。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>过去做项目，最容易掉链子的是哪个阶段或交接缝？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>5 天微项目也要走四阶段吗：“麻雀虽小五脏俱全：半天定立项三问、半天配样本边界、3 天跑评测、半天交结果+沉淀。”</div></div>
+      </section>
+      <section class="slide-note" id="s-38">
+        <div class="sn-head">
+          <span class="sn-num">P38</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">审核范式 SOP 复用：复用 ≠ 直接复制</div>
+            <div class="sn-meta">审核范式 SOP · 跨场景复用 · 01:12 - 01:20（8分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“把提示词直接复制给新部门极易翻车；真正的复用是『查三差异 + 首批全检 + 错例回写 SOP』。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>物料合规、合同初筛、报销初核、客服质检最适合按「先证明再放权」率先跑通样板。</li><li>合规提醒：此处为通用审核范式路径，不虚构假客户名与未公开准确率数字。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“案例全流程看完，最后聊我们自己：FDE 怎样通过 12 周四阶段与四道 Gate 养成？”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>公司有哪些初审活（合同/物料/报销/入驻），适合先跑样板再安全迁移？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>首批全检多久转抽检：“不按死天数拍脑袋，凭 PEV 证据：连续一批真实样本全检无高危漏检且达标后再转抽检。”</div></div>
+      </section>
+      <section class="slide-note" id="s-39">
+        <div class="sn-head">
+          <span class="sn-num">P39</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">FDE 12 周四阶段养成 &amp; 四道 Gate 闭环</div>
+            <div class="sn-meta">官方 Stage 4 第 9 课 · 12 周养成工作流 · 01:20 - 01:26（6分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“靠谱的成长靠 12 周走稳『打底 → 上手 → 交付 → 复盘沉淀』，过不了 Gate 停下补课且必须有人复核。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>打消太慢疑虑：第 4 周起就带真实业务场景一边干一边过 Gate 复核，越走越稳。</li><li>铺垫 21 问实操：一会同桌互当「Gate 复核教练」抽问自测，不许自己糊弄自己。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“下周一回到岗位，桌旁该贴什么边界纸、首周先后顺序怎么排？看下一页。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>「必须有人复核、不能自评」这条规矩，是不是专治自我感觉良好、交出去被挑刺？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>独立创业没人帮复核怎么办：“一靠班级同学结对互当严审复核官，二靠 PEV 真实样本与客户小试点外部验关。”</div></div>
+      </section>
+      <section class="slide-note" id="s-40">
+        <div class="sn-head">
+          <span class="sn-num">P40</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">《工具边界清单》四行模板与首周排序</div>
+            <div class="sn-meta">工具边界与回岗位首周铁律 · 01:26 - 01:32（6分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“回公司第一周切忌一上来全员自动发消息；严格按『先安全 → 再提效 → 后放权 → 留复盘』拿首个量化成果。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>逐行带读四行模板：写初稿、查资料让 AI 冲在前；出结论、对外发终审钥匙牢牢握在人手里。</li><li>提示企业负责人：把四行表打印贴在用 WorkBuddy 的部门工位旁，安全风险明显下降。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“6 小时官方 12 课核心骨架交付完毕；最后 28 分钟启动压轴兵器：『官方 A–E 21 问结业自测雷达』。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>看完四行边界清单与首周排序，下周一到公司你最先落地的第一件事是什么？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>老板催周一就要全自动：“投屏这页说明：先安全保口碑与账本，1 周拿到可回放评测证据再放权，管理层才放心。”</div></div>
+      </section>
+      <section class="slide-note" id="s-41">
+        <div class="sn-head">
+          <span class="sn-num">P41</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">【兵器 ④ · 实操 2】官方 A–E 21 问雷达</div>
+            <div class="sn-meta">互动兵器 ④ · 实操 2 · 官方 21 问雷达 · 01:32 - 01:52（20分钟）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“21 问自测是上真实战场前的系统体检；今天把弱和补诚实点出来复核完，明天见大客户才接得住。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>前 12 分钟按 A→E 五组由搭档抽问互核（答对且举得出例子才准点过，含糊点补，答不上点弱）。</li><li>中 4 分钟巡场看右侧红色「当前最弱一组」，提醒短板处先人工兜底、补课过关再放权。</li><li>后 4 分钟全员点右下角一键复制清单，发打卡群晒出最弱项和首周补课计划。</li></ul></div>
+        <div class="box trans"><div class="lbl">下一页过渡句</div><div>“感谢大家直面短板跑完 21 问；最后 8 分钟结业总结，带着三课方法正式出征。”</div></div>
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>测完五组 21 问，雷达图最弱那一组和自己原先以为的短板一样吗？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>两组偏弱很焦虑怎么办：“很正常。官方设 12 周四道 Gate 就是边干边补；照导出首周 5 步先守安全补最弱，下周五重测就会明显变绿。”</div></div>
+      </section>
+      <section class="slide-note" id="s-42">
+        <div class="sn-head">
+          <span class="sn-num">P42</span>
+          <div class="sn-title-wrap">
+            <div class="sn-title">结业：先证明再放权，交结果更交沉淀</div>
+            <div class="sn-meta">结业收官 · 持续践行 · 01:52 - 02:00（8分钟 · 结业仪式）</div>
+          </div>
+        </div>
+        <div class="box quote"><div class="lbl">关键金句</div><div>“真正的毕业不在合上电脑，而在下周一你按『先安全→再提效→后放权→留复盘』拿回首份书面验收并炼出首个 Skill。”</div></div>
+        <div class="box points"><div class="lbl">讲师逐条讲稿</div><ul><li>带着全场串读三张总结卡，回顾 6 小时完整交付链条。</li><li>重申职业准则：没跑通不说跑通、未公布标待确认、本地样例标演示数据，这是高客单与复利的护城河。</li></ul></div>
+        
+        <div class="box ask"><div class="lbl">现场互动提问</div><div>周一早上你最先拿哪份工具（工程单 / 安全红绿灯 / 21 问清单）打第一战？</div></div>
+        <div class="box rescue"><div class="lbl">现场追问应对</div><div>课后有老板咨询企业顾问合作：“先发安全自检与立项三问评估表约正式诊断，绝不现场随口报未评估定制价格。”</div></div>
+      </section></main>
+</body>
+</html>
