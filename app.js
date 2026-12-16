@@ -64,6 +64,7 @@ function renderSlide() {
 
   bodyEl.innerHTML = slide.html;
   bodyEl.scrollTop = 0;
+  applyWhiteLabelOnSlide();
 
   if (slide.shotConfig) renderAnnotatedShot(slide.shotConfig);
   if (document.getElementById('matrixResultBox')) renderMatrixMatcher('knowledge');
@@ -585,7 +586,38 @@ document.addEventListener('keydown', (e) => {
   else if (e.key === 'Escape') { closeDrawer(); closeLightbox(); }
 });
 
+// ===== White-Label Brand Mode (?brand=机构名&client=客户名) =====
+const WL_PARAMS = new URLSearchParams(window.location.search);
+const WL_BRAND = (WL_PARAMS.get('brand') || '').trim().slice(0, 30);
+const WL_CLIENT = (WL_PARAMS.get('client') || '').trim().slice(0, 30);
+
+function applyWhiteLabelChrome() {
+  if (!WL_BRAND && !WL_CLIENT) return;
+  const titleEl = document.querySelector('.brand-title');
+  const subEl = document.querySelector('.brand-sub');
+  if (WL_BRAND) {
+    document.title = `${WL_BRAND} · WorkBuddy 企业治理与交付工作坊`;
+    if (titleEl) titleEl.textContent = WL_BRAND;
+    if (subEl) subEl.textContent = WL_CLIENT ? `企业专场：${WL_CLIENT}` : 'WorkBuddy 企业级治理与 FDE 交付实战';
+  } else if (WL_CLIENT) {
+    document.title = `${WL_CLIENT} · WorkBuddy 企业治理与交付工作坊`;
+    if (subEl) subEl.textContent = `企业专场：${WL_CLIENT}`;
+  }
+}
+
+function applyWhiteLabelOnSlide() {
+  if (!WL_BRAND && !WL_CLIENT) return;
+  const eyebrow = document.querySelector('#slideBody .cover-eyebrow');
+  if (!eyebrow) return;
+  const parts = [];
+  if (WL_BRAND) parts.push(WL_BRAND);
+  if (WL_CLIENT) parts.push(`${WL_CLIENT}专场`);
+  parts.push('WorkBuddy 企业级交付工作坊');
+  eyebrow.textContent = parts.join(' · ');
+}
+
 window.addEventListener('DOMContentLoaded', () => {
+  applyWhiteLabelChrome();
   const hash = (window.location.hash || '').replace('#', '').trim();
   if (hash) {
     const found = ALL_SLIDES.findIndex(s => s.id === hash);
